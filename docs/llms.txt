@@ -1,0 +1,24 @@
+# WinLock · Windows app locker
+
+> Free offline app-window privacy tool. Not file encryption. Unsigned Windows x64 beta, Simplified Chinese UI. Independent GitHub project woshiyemaozi/WinLock.
+
+## Guides
+- [Free Windows app locker](https://woshiyemaozi.github.io/WinLock/)
+- [Download WinLock for Windows x64](https://woshiyemaozi.github.io/WinLock/download/)
+- [App lock features](https://woshiyemaozi.github.io/WinLock/features/)
+- [How to password protect Windows apps](https://woshiyemaozi.github.io/WinLock/guide/)
+- [Auto-lock inactive apps](https://woshiyemaozi.github.io/WinLock/auto-lock/)
+- [Desktop privacy screen](https://woshiyemaozi.github.io/WinLock/privacy-screen/)
+- [Remote Desktop privacy](https://woshiyemaozi.github.io/WinLock/remote-desktop/)
+- [Lock Telegram Desktop](https://woshiyemaozi.github.io/WinLock/telegram/)
+- [Password protect Chrome windows](https://woshiyemaozi.github.io/WinLock/chrome/)
+- [App lock vs Windows lock vs encryption](https://woshiyemaozi.github.io/WinLock/compare/)
+- [Compatibility and test results](https://woshiyemaozi.github.io/WinLock/compatibility/)
+- [Windows app locker FAQ](https://woshiyemaozi.github.io/WinLock/faq/)
+- [Privacy and local data](https://woshiyemaozi.github.io/WinLock/privacy/)
+- [Security limits](https://woshiyemaozi.github.io/WinLock/security/)
+- [Release notes](https://woshiyemaozi.github.io/WinLock/changelog/)
+- [About this WinLock project](https://woshiyemaozi.github.io/WinLock/about/)
+- [简体中文](https://woshiyemaozi.github.io/WinLock/zh-cn/)
+- [繁體中文](https://woshiyemaozi.github.io/WinLock/zh-tw/)
+- [Release](https://github.com/woshiyemaozi/WinLock/releases/tag/v5.1.0-beta)
