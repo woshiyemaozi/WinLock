@@ -1,5 +1,7 @@
 # WinLock · Windows 应用锁 / Free Windows App Locker
 
+[官网 · Website](https://woshiyemaozi.github.io/WinLock/) · [简体中文官网](https://woshiyemaozi.github.io/WinLock/zh-cn/) · [繁體中文官網](https://woshiyemaozi.github.io/WinLock/zh-tw/)
+
 [简体中文](README.zh-CN.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [FAQ 中文](FAQ.md) · [FAQ English](FAQ.en.md)
 
 **给指定的电脑软件加密码，不用锁住整个 Windows 桌面。** 例如，你可以让闲置的 Telegram 自动上锁，继续在 Chrome 里工作。回来输入一次密码，就能解锁所有选中的应用窗口。

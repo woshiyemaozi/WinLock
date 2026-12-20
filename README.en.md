@@ -1,5 +1,7 @@
 # How to password protect individual apps on Windows with WinLock
 
+[WinLock website](https://woshiyemaozi.github.io/WinLock/)
+
 [简体中文](README.zh-CN.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [FAQ 中文](FAQ.md) · [FAQ English](FAQ.en.md)
 
 **[下载 Windows x64 安装包 / Download MSI](https://github.com/woshiyemaozi/WinLock/releases/download/v5.1.0-beta/WinLock-5.1.0-x64.msi)** · [ZIP](https://github.com/woshiyemaozi/WinLock/releases/download/v5.1.0-beta/WinLock-5.1.0-x64.zip) · [SHA-256](https://github.com/woshiyemaozi/WinLock/releases/download/v5.1.0-beta/SHA256SUMS.txt) · [Releases](https://github.com/woshiyemaozi/WinLock/releases/tag/v5.1.0-beta)
