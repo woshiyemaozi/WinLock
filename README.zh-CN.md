@@ -1,5 +1,7 @@
 # Windows 应用锁使用指南：如何给电脑软件设置密码
 
+**[下载中心 · macOS + Windows](https://woshiyemaozi.github.io/MakLock-Secure/zh-cn/apps/)** · [下载 macOS · DMG](https://github.com/woshiyemaozi/MakLock-Secure/releases/download/v1.5.4/Maclock-Secure-MacOS-1.5.4-universal.dmg)
+
 [WinLock 中文官网](https://woshiyemaozi.github.io/WinLock/zh-cn/)
 
 [简体中文](README.zh-CN.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [FAQ 中文](FAQ.md) · [FAQ English](FAQ.en.md)

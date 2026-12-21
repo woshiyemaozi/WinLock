@@ -1,5 +1,7 @@
 # Windows 應用程式鎖：替電腦軟體設定密碼
 
+**[下載中心 · macOS + Windows](https://woshiyemaozi.github.io/MakLock-Secure/zh-tw/apps/)** · [下載 macOS · DMG](https://github.com/woshiyemaozi/MakLock-Secure/releases/download/v1.5.4/Maclock-Secure-MacOS-1.5.4-universal.dmg)
+
 [WinLock 繁體中文官網](https://woshiyemaozi.github.io/WinLock/zh-tw/)
 
 [简体中文](README.zh-CN.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [FAQ 中文](FAQ.md) · [FAQ English](FAQ.en.md)

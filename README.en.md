@@ -1,5 +1,7 @@
 # How to password protect individual apps on Windows with WinLock
 
+**[Download center · macOS + Windows](https://woshiyemaozi.github.io/MakLock-Secure/apps/)** · [Download macOS · DMG](https://github.com/woshiyemaozi/MakLock-Secure/releases/download/v1.5.4/Maclock-Secure-MacOS-1.5.4-universal.dmg)
+
 [WinLock website](https://woshiyemaozi.github.io/WinLock/)
 
 [简体中文](README.zh-CN.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [FAQ 中文](FAQ.md) · [FAQ English](FAQ.en.md)

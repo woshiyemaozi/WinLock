@@ -1,6 +1,6 @@
 # WinLock · Windows app locker
 
-> Free offline app-window privacy tool. Not file encryption. Unsigned Windows x64 beta, Simplified Chinese UI. Independent GitHub project woshiyemaozi/WinLock.
+> Free offline app-window privacy tool. Not file encryption. Unsigned Windows x64 release, Simplified Chinese UI. Independent GitHub project woshiyemaozi/WinLock.
 
 ## Guides
 - [Free Windows app locker](https://woshiyemaozi.github.io/WinLock/)
@@ -22,3 +22,11 @@
 - [简体中文](https://woshiyemaozi.github.io/WinLock/zh-cn/)
 - [繁體中文](https://woshiyemaozi.github.io/WinLock/zh-tw/)
 - [Release](https://github.com/woshiyemaozi/WinLock/releases/tag/v8.0.4)
+
+## Maclock Secure 1.5.4 / WinLock 8.0.4
+- [Download center · en](https://woshiyemaozi.github.io/MakLock-Secure/apps/)
+- [Maclock Secure · en](https://woshiyemaozi.github.io/MakLock-Secure/download/)
+- [下载中心 · zh-CN](https://woshiyemaozi.github.io/MakLock-Secure/zh-cn/apps/)
+- [Maclock Secure · zh-CN](https://woshiyemaozi.github.io/MakLock-Secure/zh-cn/download/)
+- [下載中心 · zh-TW](https://woshiyemaozi.github.io/MakLock-Secure/zh-tw/apps/)
+- [Maclock Secure · zh-TW](https://woshiyemaozi.github.io/MakLock-Secure/zh-tw/download/)

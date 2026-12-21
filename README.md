@@ -1,5 +1,7 @@
 # WinLock · Windows 应用锁 / Free Windows App Locker
 
+**[下载中心 · macOS + Windows](https://woshiyemaozi.github.io/MakLock-Secure/zh-cn/apps/)** · [下载 macOS · DMG](https://github.com/woshiyemaozi/MakLock-Secure/releases/download/v1.5.4/Maclock-Secure-MacOS-1.5.4-universal.dmg)
+
 [官网 · Website](https://woshiyemaozi.github.io/WinLock/) · [简体中文官网](https://woshiyemaozi.github.io/WinLock/zh-cn/) · [繁體中文官網](https://woshiyemaozi.github.io/WinLock/zh-tw/)
 
 [简体中文](README.zh-CN.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [FAQ 中文](FAQ.md) · [FAQ English](FAQ.en.md)
