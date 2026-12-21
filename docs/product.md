@@ -12,4 +12,4 @@ People who want selected app windows to lock separately, without ending their de
 
 Use the project repository for release notes and general feedback. Include version and a synthetic example. Never post real passwords, private logs or screenshots.
 
-[WinLock 5.1.0 Beta](https://woshiyemaozi.github.io/WinLock/about/)
+[WinLock 8.0.4](https://woshiyemaozi.github.io/WinLock/about/)

@@ -4,14 +4,14 @@
 
 [简体中文](README.zh-CN.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [FAQ 中文](FAQ.md) · [FAQ English](FAQ.en.md)
 
-**[下载 Windows x64 安装包 / Download MSI](https://github.com/woshiyemaozi/WinLock/releases/download/v5.1.0-beta/WinLock-5.1.0-x64.msi)** · [ZIP](https://github.com/woshiyemaozi/WinLock/releases/download/v5.1.0-beta/WinLock-5.1.0-x64.zip) · [SHA-256](https://github.com/woshiyemaozi/WinLock/releases/download/v5.1.0-beta/SHA256SUMS.txt) · [Releases](https://github.com/woshiyemaozi/WinLock/releases/tag/v5.1.0-beta)
+**[下载 Windows x64 安装包 / Download MSI](https://github.com/woshiyemaozi/WinLock/releases/download/v8.0.4/WinLock-8.0.4-x64.msi)** · [ZIP](https://github.com/woshiyemaozi/WinLock/releases/download/v8.0.4/WinLock-8.0.4-x64-win11.zip) · [SHA-256](https://github.com/woshiyemaozi/WinLock/releases/download/v8.0.4/SHA256SUMS.txt) · [Releases](https://github.com/woshiyemaozi/WinLock/releases/tag/v8.0.4)
 
-WinLock 5.1.0 Beta is a free, offline Windows x64 app locker tested on Windows 10. The interface is in Simplified Chinese. Use the labels below to find each control.
+WinLock 8.0.4 is a free, offline Windows x64 app locker tested on Windows 10 and Windows 11. The interface is in Simplified Chinese. Use the labels below to find each control.
 
 ## Protect your first app
 
 1. Download the unsigned MSI, or extract the ZIP for the same installer and Chinese notes. The GitHub source archives contain documentation only.
-2. In PowerShell, run `Get-FileHash .\WinLock-5.1.0-x64.msi -Algorithm SHA256`. Compare the result with the MSI entry in the checksum file.
+2. In PowerShell, run `Get-FileHash .\WinLock-8.0.4-x64.msi -Algorithm SHA256`. Compare the result with the MSI entry in the checksum file.
 3. Install and open WinLock.exe from the installation folder. Setup adds a Windows sign-in startup entry. On first use, choose a unique app password of at least eight characters and select a normal desktop executable. Do not select system, recovery or remote administration tools.
 4. Select **添加应用** to add another app. Press F7 to cover the desktop. Click the cover and verify once to unlock the group. Test this while you have local access.
 

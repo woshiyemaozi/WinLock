@@ -12,4 +12,4 @@ Fresh installs default to no restart. Upgrades can retain your old rules. Forced
 
 The beta is unsigned and has no independent security audit. Use a private reporting channel if available. Otherwise request private contact without revealing a vulnerability or personal details.
 
-[WinLock 5.1.0 Beta](https://woshiyemaozi.github.io/WinLock/security/)
+[WinLock 8.0.4](https://woshiyemaozi.github.io/WinLock/security/)

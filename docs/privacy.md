@@ -12,4 +12,4 @@ Events can include app names and times. Up to 300 entries are retained, with ent
 
 No analytics scripts or tracking pixels are added. Hosting, downloads and remote access providers have their own policies. Do not post logs, passwords, addresses or personal screenshots.
 
-[WinLock 5.1.0 Beta](https://woshiyemaozi.github.io/WinLock/privacy/)
+[WinLock 8.0.4](https://woshiyemaozi.github.io/WinLock/privacy/)

@@ -12,4 +12,4 @@ One successful verification restores access to every protected app. After that, 
 
 Use F6 for the panel, F7 to cover the desktop, Ctrl + Alt + L to lock apps and Ctrl + Alt + P for settings. Conflicting shortcuts are rejected.
 
-[WinLock 5.1.0 Beta](https://woshiyemaozi.github.io/WinLock/features/)
+[WinLock 8.0.4](https://woshiyemaozi.github.io/WinLock/features/)

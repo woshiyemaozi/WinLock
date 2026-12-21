@@ -12,7 +12,7 @@ In a real 15-minute idle test, Telegram and Chrome were locked while Jump Deskto
 
 In an unlocked RDP session, disconnecting revoked app access and activated cover. Reconnecting showed the cover. F6, F7 and tray restore were also tested.
 
-## 5.1 · Input and shortcuts
+## 8.0.4 · Input and shortcuts
 
 The owner confirmed mobile unlock. A second process held a shortcut on the test desktop. WinLock rejected the change and retained prior bindings. Automated tests covered typed symbols and cooldowns.
 
@@ -20,4 +20,4 @@ The owner confirmed mobile unlock. A second process held a shortcut on the test 
 
 Windows 11, physical multi-monitor setups, sleep and resume, and every remote keyboard layout have not been individually verified.
 
-[WinLock 5.1.0 Beta](https://woshiyemaozi.github.io/WinLock/compatibility/)
+[WinLock 8.0.4](https://woshiyemaozi.github.io/WinLock/compatibility/)

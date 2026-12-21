@@ -10,9 +10,9 @@
 
 **Windows 應用程式鎖**：替指定軟體上鎖，離座時一鍵遮住螢幕。[繁體中文操作指南](README.zh-TW.md)
 
-**[下载 Windows x64 安装包 / Download MSI](https://github.com/woshiyemaozi/WinLock/releases/download/v5.1.0-beta/WinLock-5.1.0-x64.msi)** · [ZIP](https://github.com/woshiyemaozi/WinLock/releases/download/v5.1.0-beta/WinLock-5.1.0-x64.zip) · [SHA-256](https://github.com/woshiyemaozi/WinLock/releases/download/v5.1.0-beta/SHA256SUMS.txt) · [Releases](https://github.com/woshiyemaozi/WinLock/releases/tag/v5.1.0-beta)
+**[下载 Windows x64 安装包 / Download MSI](https://github.com/woshiyemaozi/WinLock/releases/download/v8.0.4/WinLock-8.0.4-x64.msi)** · [ZIP](https://github.com/woshiyemaozi/WinLock/releases/download/v8.0.4/WinLock-8.0.4-x64-win11.zip) · [SHA-256](https://github.com/woshiyemaozi/WinLock/releases/download/v8.0.4/SHA256SUMS.txt) · [Releases](https://github.com/woshiyemaozi/WinLock/releases/tag/v8.0.4)
 
-Windows x64 · 5.1.0 Beta · 免费离线使用，无需注册 · Free, offline, no account · 未签名 / Unsigned
+Windows x64 · 8.0.4 · 免费离线使用，无需注册 · Free, offline, no account · 未签名 / Unsigned
 
 ![WinLock Windows 应用锁：给指定程序加密码 / Password protect Windows apps](assets/banner.png)
 
@@ -40,7 +40,7 @@ Windows x64 · 5.1.0 Beta · 免费离线使用，无需注册 · Free, offline,
 
 ## 功能图解 / Feature gallery
 
-以下均为模拟数据绘制的示意图，不是真实桌面截图。Illustrations use sample data. The 5.1 interface is in Simplified Chinese.
+以下均为模拟数据绘制的示意图，不是真实桌面截图。Illustrations use sample data. The 8.0.4 interface is in Simplified Chinese.
 
 ![F7 离座遮挡 / Desktop privacy screen](assets/privacy-screen.png)
 ![手机远程点按输入 / On-screen keyboard for remote access](assets/mobile-keyboard.png)
